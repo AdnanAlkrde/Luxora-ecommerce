@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Order Confirmed | LUXORA</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/order-success.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+
+</head>
+
+<body>
+
+  <!-- Announcement -->
+
+  <div class="announcement">
+    Free shipping on orders over $100
+  </div>
+
+
+  <!-- Header -->
+
+  <header class="header">
+
+    <div class="container navbar">
+
+      <a href="../index.html" class="logo">
+        LUXORA<span>.</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="../index.html#categories">Categories</a>
+        <a href="../index.html#featured">Featured</a>
+        <a href="my-orders.html">My Orders</a>
+      </nav>
+
+      <div class="nav-actions">
+
+        <a href="products.html" class="icon-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+
+        <a href="wishlist.html" class="icon-btn">
+          <i class="fa-regular fa-heart"></i>
+          <span class="counter">0</span>
+        </a>
+
+        <a href="cart.html" class="icon-btn">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="counter cart-count">0</span>
+        </a>
+
+        <a href="login.html" class="login-btn">
+          Login
+        </a>
+
+      </div>
+
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- Order Success -->
+
+  <main>
+
+    <section class="success-section">
+
+      <div class="container">
+
+        <div class="success-card">
+
+          <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+          </div>
+
+          <span class="success-eyebrow">
+            ORDER CONFIRMED
+          </span>
+
+          <h1>Thank You For Your Order!</h1>
+
+          <p class="success-description">
+            Your order has been placed successfully.
+            We appreciate your trust in LUXORA.
+          </p>
+
+
+          <div class="order-details">
+
+            <div class="order-detail-row">
+              <span>Order Number</span>
+              <strong id="successOrderId">---</strong>
+            </div>
+
+            <div class="order-detail-row">
+              <span>Order Date</span>
+              <strong id="successOrderDate">---</strong>
+            </div>
+
+            <div class="order-detail-row">
+              <span>Payment Method</span>
+              <strong id="successPaymentMethod">---</strong>
+            </div>
+
+            <div class="order-detail-row total-detail">
+              <span>Total Paid</span>
+              <strong id="successOrderTotal">$0.00</strong>
+            </div>
+
+          </div>
+
+
+          <div class="success-note">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <p>
+              Your order details have been saved successfully.
+              Thank you for shopping with us!
+            </p>
+
+          </div>
+
+
+          <div class="success-actions">
+
+            <a href="products.html" class="continue-shopping-btn">
+              Continue Shopping
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="../index.html" class="home-btn">
+              Back To Home
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+
+  <footer class="footer">
+
+    <div class="container footer-content">
+
+      <div class="footer-brand">
+
+        <a href="../index.html" class="logo">
+          LUXORA<span>.</span>
+        </a>
+
+        <p>
+          Discover premium products and enjoy
+          a better shopping experience with LUXORA.
+        </p>
+
+      </div>
+
+      <div class="footer-column">
+
+        <h3>Quick Links</h3>
+
+        <a href="../index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="cart.html">My Cart</a>
+
+      </div>
+
+      <div class="footer-column">
+
+        <h3>Customer Service</h3>
+
+        <a href="#">Contact Us</a>
+        <a href="#">Shipping Policy</a>
+        <a href="#">Returns & Refunds</a>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 LUXORA. All rights reserved.</p>
+    </div>
+
+  </footer>
+
+
+  <!-- JavaScript -->
+
+  <script src="../js/main.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/order-success.js"></script>
+
+</body>
+
+</html>

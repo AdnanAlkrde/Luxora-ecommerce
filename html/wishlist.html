@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Wishlist | LUXORA</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/wishlist.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ==============================
+       ANNOUNCEMENT
+  ============================== -->
+
+    <div class="announcement">Free shipping on orders over $100</div>
+
+    <!-- ==============================
+       HEADER & NAVBAR
+  ============================== -->
+
+    <header class="header">
+      <div class="container navbar">
+        <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+        <nav class="nav-links">
+          <a href="../index.html">Home</a>
+
+          <a href="products.html">Shop</a>
+
+          <a href="../index.html#categories">Categories</a>
+
+          <a href="../index.html#featured">Featured</a>
+
+          <a href="my-orders.html">My Orders</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="products.html" class="icon-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+            <i class="fa-regular fa-heart"></i>
+            <span class="counter">0</span>
+          </a>
+
+          <a href="cart.html" class="icon-btn" aria-label="Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="counter cart-count">0</span>
+          </a>
+
+          <a href="login.html" class="login-btn"> Login </a>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==============================
+       WISHLIST HERO
+  ============================== -->
+
+    <section class="wishlist-hero">
+      <div class="container">
+        <p class="wishlist-eyebrow">YOUR FAVORITES</p>
+
+        <h1>My Wishlist</h1>
+
+        <p>All the products you love, in one place.</p>
+      </div>
+    </section>
+
+    <!-- ==============================
+       BREADCRUMB
+  ============================== -->
+
+    <div class="wishlist-breadcrumb container">
+      <a href="../index.html">Home</a>
+
+      <i class="fa-solid fa-chevron-right"></i>
+
+      <span>Wishlist</span>
+    </div>
+
+    <!-- ==============================
+       WISHLIST SECTION
+  ============================== -->
+
+    <section class="wishlist-section container">
+      <div class="wishlist-heading">
+        <h2>Saved Products</h2>
+
+        <span id="wishlistItemsCount"> 0 items </span>
+      </div>
+
+      <!-- Wishlist Products -->
+
+      <div id="wishlistProducts" class="wishlist-grid"></div>
+
+      <!-- Empty Wishlist -->
+
+      <div id="emptyWishlist" class="empty-wishlist">
+        <div class="empty-wishlist-icon">
+          <i class="fa-regular fa-heart"></i>
+        </div>
+
+        <h2>Your wishlist is empty</h2>
+
+        <p>
+          You haven't saved any products yet. Explore our collection and find
+          something you love.
+        </p>
+
+        <a href="products.html" class="browse-products-btn">
+          Explore Products
+
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==============================
+       FOOTER
+  ============================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+            <p>Discover your style. Experience luxury.</p>
+          </div>
+
+          <div class="footer-bottom">
+            <p>© 2026 LUXORA. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==============================
+       JAVASCRIPT
+  ============================== -->
+
+    <script src="../js/products.js"></script>
+
+    <script src="../js/main.js"></script>
+
+    <script src="../js/wishlist.js"></script>
+
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

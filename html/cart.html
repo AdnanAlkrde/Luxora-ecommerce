@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Shopping Cart | LUXORA</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/cart.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ==============================
+       ANNOUNCEMENT
+  ============================== -->
+
+    <div class="announcement">Free shipping on orders over $100</div>
+
+    <!-- ==============================
+       HEADER & NAVBAR
+  ============================== -->
+
+    <header class="header">
+      <div class="container navbar">
+        <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+        <nav class="nav-links">
+          <a href="../index.html">Home</a>
+
+          <a href="products.html">Shop</a>
+
+          <a href="../index.html#categories">Categories</a>
+
+          <a href="../index.html#featured">Featured</a>
+
+          <a href="my-orders.html">My Orders</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="products.html" class="icon-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+            <i class="fa-regular fa-heart"></i>
+            <span class="counter">0</span>
+          </a>
+
+          <a href="cart.html" class="icon-btn" aria-label="Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="counter cart-count">0</span>
+          </a>
+
+          <a href="login.html" class="login-btn"> Login </a>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==============================
+         CART HERO
+    ============================== -->
+
+      <section class="cart-hero">
+        <div class="container">
+          <span>YOUR SHOPPING BAG</span>
+
+          <h1>Shopping Cart</h1>
+
+          <p>Review your items before completing your order.</p>
+        </div>
+      </section>
+
+      <!-- ==============================
+         CART SECTION
+    ============================== -->
+
+      <section class="cart-section">
+        <div class="container">
+          <!-- Breadcrumb -->
+
+          <div class="breadcrumb">
+            <a href="../index.html">Home</a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>Shopping Cart</span>
+          </div>
+
+          <div class="cart-layout">
+            <!-- Cart Items -->
+
+            <div class="cart-main">
+              <div class="cart-heading">
+                <h2>Your Items</h2>
+
+                <span id="cartItemsCount">0 Items</span>
+              </div>
+
+              <div class="cart-items" id="cartItems">
+                <!-- Cart items will be added using JavaScript -->
+              </div>
+
+              <!-- Empty Cart -->
+
+              <div class="empty-cart" id="emptyCart" hidden>
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <h3>Your Cart Is Empty</h3>
+
+                <p>Looks like you haven't added anything to your cart yet.</p>
+
+                <a href="products.html" class="continue-shopping">
+                  Start Shopping
+
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+
+              <a href="products.html" class="back-to-shop">
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Continue Shopping
+              </a>
+            </div>
+
+            <!-- Order Summary -->
+
+            <aside class="cart-summary">
+              <h2>Order Summary</h2>
+
+              <div class="summary-row">
+                <span>Subtotal</span>
+
+                <strong id="cartSubtotal">$0.00</strong>
+              </div>
+
+              <div class="summary-row">
+                <span>Shipping</span>
+
+                <strong id="cartShipping">$0.00</strong>
+              </div>
+
+              <div class="shipping-note" id="shippingNote">
+                Add products to your cart to see shipping details.
+              </div>
+
+              <div class="summary-divider"></div>
+
+              <div class="summary-row total-row">
+                <span>Total</span>
+
+                <strong id="cartTotal">$0.00</strong>
+              </div>
+
+              <a href="checkout.html" class="checkout-btn" id="checkoutBtn">
+                Proceed To Checkout
+
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+
+              <div class="secure-checkout">
+                <i class="fa-solid fa-lock"></i>
+
+                Secure Checkout
+              </div>
+
+              <div class="payment-methods">
+                <i class="fa-brands fa-cc-visa"></i>
+
+                <i class="fa-brands fa-cc-mastercard"></i>
+
+                <i class="fa-brands fa-cc-paypal"></i>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==============================
+       FOOTER
+  ============================== -->
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+          <p>
+            Discover premium products and enjoy a better shopping experience
+            with LUXORA.
+          </p>
+
+          <div class="social-links">
+            <a href="#">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="#">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+
+          <a href="../index.html">Home</a>
+
+          <a href="products.html">Shop</a>
+
+          <a href="../index.html#categories">Categories</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Customer Service</h3>
+
+          <a href="#">Contact Us</a>
+
+          <a href="#">Shipping Policy</a>
+
+          <a href="#">Returns & Refunds</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>My Account</h3>
+
+          <a href="login.html">Login</a>
+
+          <a href="signup.html">Register</a>
+
+          <a href="cart.html">My Cart</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 LUXORA. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ==============================
+       JAVASCRIPT
+  ============================== -->
+
+    <script src="../js/products.js"></script>
+
+    <script src="../js/main.js"></script>
+
+    <script src="../js/cart.js"></script>
+
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

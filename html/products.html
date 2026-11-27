@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Shop | LUXORA</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/products.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Announcement -->
+    <div class="announcement">Free shipping on orders over $100</div>
+
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="products.html" class="active">Shop</a></li>
+          <li><a href="../index.html#categories">Categories</a></li>
+          <li><a href="../index.html#featured">Featured</a></li>
+          <li><a href="my-orders.html">My Orders</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <a href="wishlist.html" class="icon-btn">
+            <i class="fa-regular fa-heart"></i>
+            <span class="counter">0</span>
+          </a>
+
+          <a href="cart.html" class="icon-btn">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="counter cart-count">0</span>
+          </a>
+
+          <a href="login.html" class="login-btn">Login</a>
+
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Shop Hero -->
+      <section class="shop-hero">
+        <div class="container">
+          <span>OUR COLLECTION</span>
+
+          <h1>Discover Our Products</h1>
+
+          <p>
+            Explore our premium collection and find everything you need in one
+            place.
+          </p>
+        </div>
+      </section>
+
+      <!-- Shop Section -->
+      <section class="shop-section">
+        <div class="container">
+          <!-- Breadcrumb -->
+          <div class="breadcrumb">
+            <a href="../index.html">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>Shop</span>
+          </div>
+
+          <!-- Shop Header -->
+          <div class="shop-heading">
+            <div>
+              <h2>All Products</h2>
+              <p>Find your favorite products</p>
+            </div>
+
+            <span id="productsCount">8 Products</span>
+          </div>
+
+          <!-- Filters -->
+          <div class="shop-toolbar">
+            <div class="shop-search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search products..."
+              />
+            </div>
+
+            <div class="shop-filters">
+              <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Shoes">Shoes</option>
+                <option value="Watches">Watches</option>
+                <option value="Bags">Bags</option>
+                <option value="Electronics">Electronics</option>
+              </select>
+
+              <select id="priceFilter">
+                <option value="all">All Prices</option>
+                <option value="0-50">$0 - $50</option>
+                <option value="50-100">$50 - $100</option>
+                <option value="100-150">$100 - $150</option>
+                <option value="150-999">$150+</option>
+              </select>
+
+              <select id="sortFilter">
+                <option value="default">Default Sorting</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Products -->
+          <div class="shop-products-grid" id="shopProducts">
+            <!-- Products will be added using JavaScript -->
+          </div>
+
+          <!-- Empty State -->
+          <div class="empty-products" id="emptyProducts" hidden>
+            <i class="fa-solid fa-box-open"></i>
+
+            <h3>No Products Found</h3>
+
+            <p>Try changing your search or filters.</p>
+
+            <button id="resetFilters">Reset Filters</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+          <p>
+            Discover premium products and enjoy a better shopping experience
+            with LUXORA.
+          </p>
+
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <a href="../index.html">Home</a>
+          <a href="products.html">Shop</a>
+          <a href="../index.html#categories">Categories</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Customer Service</h3>
+          <a href="#">Contact Us</a>
+          <a href="#">Shipping Policy</a>
+          <a href="#">Returns & Refunds</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>My Account</h3>
+          <a href="login.html">Login</a>
+          <a href="signup.html">Register</a>
+          <a href="cart.html">My Cart</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 LUXORA. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="../js/products.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/shop.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

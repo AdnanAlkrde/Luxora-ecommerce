@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>My Orders | LUXORA</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/my-orders.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Announcement -->
+    <div class="announcement">
+      <p>Free Shipping on Orders Over $100</p>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+        <nav class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="products.html">Shop</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="cart.html">Cart</a>
+          <a href="my-orders.html">My Orders</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="wishlist.html" class="icon-btn">
+            <i class="fa-regular fa-heart"></i>
+            <span class="counter wishlist-count">0</span>
+          </a>
+
+          <a href="cart.html" class="icon-btn">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="counter cart-count">0</span>
+          </a>
+
+          <a href="login.html" class="login-btn">Login</a>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- My Orders Hero -->
+    <section class="orders-hero">
+      <div class="container">
+        <p class="orders-eyebrow">YOUR ACCOUNT</p>
+
+        <h1>My Orders</h1>
+
+        <p>Track your purchases and view your order history.</p>
+      </div>
+    </section>
+
+    <!-- Orders Section -->
+    <section class="orders-section">
+      <div class="container">
+        <div class="orders-header">
+          <div>
+            <h2>Order History</h2>
+            <p>View all your previous purchases.</p>
+          </div>
+
+          <span class="orders-count" id="ordersCount"> 0 Orders </span>
+        </div>
+
+        <!-- Orders Container -->
+        <div class="orders-container" id="ordersContainer"></div>
+
+        <!-- Empty Orders -->
+        <div class="empty-orders" id="emptyOrders" hidden>
+          <div class="empty-orders-icon">
+            <i class="fa-solid fa-box-open"></i>
+          </div>
+
+          <h3>No Orders Yet</h3>
+
+          <p>
+            You haven't placed any orders yet. Start shopping to see your orders
+            here.
+          </p>
+
+          <a href="products.html" class="shop-now-btn">
+            Start Shopping
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 LUXORA. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/products.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/my-orders.js"></script>
+  </body>
+</html>

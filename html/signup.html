@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Create Account | LUXORA</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/auth.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Announcement -->
+    <div class="announcement">Free shipping on orders over $100</div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container navbar">
+        <a href="../index.html" class="logo"> LUXORA<span>.</span> </a>
+
+        <nav class="nav-links">
+          <a href="../index.html">Home</a>
+
+          <a href="products.html">Shop</a>
+
+          <a href="../index.html#categories">Categories</a>
+
+          <a href="../index.html#featured">Featured</a>
+
+          <a href="my-orders.html">My Orders</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="products.html" class="icon-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+            <i class="fa-regular fa-heart"></i>
+            <span class="counter">0</span>
+          </a>
+
+          <a href="cart.html" class="icon-btn" aria-label="Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="counter cart-count">0</span>
+          </a>
+        </div>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Signup Section -->
+    <main class="auth-section">
+      <div class="auth-container">
+        <!-- Image Side -->
+        <div class="auth-image login-image">
+          <div class="auth-image-content">
+            <span>JOIN LUXORA</span>
+
+            <h2>Style Starts Here.</h2>
+
+            <p>
+              Create your account and discover a world of premium products and
+              exclusive offers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Form Side -->
+        <div class="auth-form-container">
+          <div class="auth-form-header">
+            <span class="auth-eyebrow">GET STARTED</span>
+
+            <h1>Create Account</h1>
+
+            <p>Fill in your details to create your LUXORA account.</p>
+          </div>
+
+          <form id="signupForm" class="auth-form">
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="signupName">Full Name</label>
+
+              <div class="input-wrapper">
+                <i class="fa-regular fa-user"></i>
+
+                <input
+                  type="text"
+                  id="signupName"
+                  placeholder="Enter your full name"
+                  required
+                  minlength="3"
+                />
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="signupEmail">Email Address</label>
+
+              <div class="input-wrapper">
+                <i class="fa-regular fa-envelope"></i>
+
+                <input
+                  type="email"
+                  id="signupEmail"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Password -->
+            <div class="form-group">
+              <label for="signupPassword">Password</label>
+
+              <div class="input-wrapper">
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                  type="password"
+                  id="signupPassword"
+                  placeholder="Create a password"
+                  required
+                  minlength="8"
+                />
+
+                <button
+                  type="button"
+                  class="toggle-password"
+                  data-target="signupPassword"
+                  aria-label="Show password"
+                >
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="form-group">
+              <label for="confirmPassword">Confirm Password</label>
+
+              <div class="input-wrapper">
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                  type="password"
+                  id="confirmPassword"
+                  placeholder="Confirm your password"
+                  required
+                  minlength="8"
+                />
+
+                <button
+                  type="button"
+                  class="toggle-password"
+                  data-target="confirmPassword"
+                  aria-label="Show password"
+                >
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Terms -->
+            <div class="form-options">
+              <label class="remember-label">
+                <input type="checkbox" id="acceptTerms" required />
+
+                <span> I agree to the Terms & Conditions </span>
+              </label>
+            </div>
+
+            <!-- Message -->
+            <p class="auth-message" id="signupMessage"></p>
+
+            <!-- Submit -->
+            <button type="submit" class="auth-submit-btn">
+              Create Account
+
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+
+          <!-- Login Link -->
+          <div class="auth-switch">
+            <p>
+              Already have an account?
+
+              <a href="login.html">Sign In</a>
+            </p>
+          </div>
+
+          <!-- Back Home -->
+          <a href="../index.html" class="back-home">
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Back to Home
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="auth-footer">
+      <p>© 2026 LUXORA. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

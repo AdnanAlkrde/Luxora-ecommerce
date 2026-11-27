@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>LUXORA | Modern Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Announcement -->
+    <div class="announcement">Free shipping on orders over $100</div>
+
+    <!-- Navbar -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo"> LUXORA<span>.</span> </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="html/products.html">Shop</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#featured">Featured</a></li>
+          <li><a href="html/my-orders.html">My Orders</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <a href="html/wishlist.html" class="icon-btn">
+            <i class="fa-regular fa-heart"></i>
+            <span class="counter">0</span>
+          </a>
+
+          <a href="html/cart.html" class="icon-btn">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="counter cart-count">0</span>
+          </a>
+
+          <a href="html/login.html" class="login-btn"> Login </a>
+
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <span class="hero-label">
+              <i class="fa-solid fa-star"></i>
+              NEW COLLECTION 2026
+            </span>
+
+            <h1>
+              Discover Your
+              <span>Unique Style.</span>
+            </h1>
+
+            <p>
+              Explore our latest collection of premium products designed to make
+              your everyday life better.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="html/products.html" class="primary-btn">
+                Shop Now
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+
+              <a href="#categories" class="secondary-btn">
+                Explore Categories
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div>
+                <h3>10K+</h3>
+                <span>Happy Customers</span>
+              </div>
+
+              <div>
+                <h3>500+</h3>
+                <span>Products</span>
+              </div>
+
+              <div>
+                <h3>4.9</h3>
+                <span>Customer Rating</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000"
+              alt="Luxury fashion store"
+            />
+
+            <div class="floating-card">
+              <i class="fa-solid fa-truck-fast"></i>
+              <div>
+                <strong>Free Shipping</strong>
+                <span>On orders over $100</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories -->
+      <section class="categories section-padding" id="categories">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label">EXPLORE</span>
+              <h2>Shop By Category</h2>
+            </div>
+
+            <a href="html/products.html" class="view-all">
+              View All <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="categories-grid">
+            <a href="html/products.html" class="category-card">
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                alt="Shoes"
+              />
+              <div class="category-overlay">
+                <h3>Shoes</h3>
+                <span>Explore Collection</span>
+              </div>
+            </a>
+
+            <a href="html/products.html" class="category-card">
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                alt="Watches"
+              />
+              <div class="category-overlay">
+                <h3>Watches</h3>
+                <span>Explore Collection</span>
+              </div>
+            </a>
+
+            <a href="html/products.html" class="category-card">
+              <img
+                src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500"
+                alt="Bags"
+              />
+              <div class="category-overlay">
+                <h3>Bags</h3>
+                <span>Explore Collection</span>
+              </div>
+            </a>
+
+            <a href="html/products.html" class="category-card">
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                alt="Electronics"
+              />
+              <div class="category-overlay">
+                <h3>Electronics</h3>
+                <span>Explore Collection</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="featured section-padding" id="featured">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label">OUR COLLECTION</span>
+              <h2>Featured Products</h2>
+              <p>Discover our handpicked products just for you.</p>
+            </div>
+
+            <a href="html/products.html" class="view-all">
+              View All <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="products-grid" id="featuredProducts">
+            <!-- Products will be added using JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter">
+        <div class="container newsletter-content">
+          <div>
+            <span class="section-label">STAY CONNECTED</span>
+            <h2>Get 10% Off Your First Order</h2>
+            <p>Subscribe to receive exclusive offers and updates.</p>
+          </div>
+
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"> LUXORA<span>.</span> </a>
+
+          <p>
+            Discover premium products and enjoy a better shopping experience
+            with LUXORA.
+          </p>
+
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="html/products.html">Shop</a>
+          <a href="#categories">Categories</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Customer Service</h3>
+          <a href="#">Contact Us</a>
+          <a href="#">Shipping Policy</a>
+          <a href="#">Returns & Refunds</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>My Account</h3>
+          <a href="html/login.html">Login</a>
+          <a href="html/signup.html">Register</a>
+          <a href="html/cart.html">My Cart</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 LUXORA. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
