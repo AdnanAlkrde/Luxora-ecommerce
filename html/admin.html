@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Dashboard | LUXORA</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/admin.css">
+
+</head>
+
+<body>
+
+  <div class="admin-layout">
+
+    <!-- ===============================
+         Sidebar
+    ================================ -->
+
+    <aside class="admin-sidebar">
+
+      <a href="../index.html" class="admin-logo">
+        LUXORA
+      </a>
+
+      <!-- Admin Profile -->
+
+      <div class="admin-profile">
+
+        <div class="admin-avatar">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+
+        <div>
+          <h3>Administrator</h3>
+          <p>Store Manager</p>
+        </div>
+
+      </div>
+
+      <!-- Navigation -->
+
+      <nav class="admin-navigation">
+
+        <a href="#dashboard" class="active">
+          <i class="fa-solid fa-chart-pie"></i>
+          Dashboard
+        </a>
+
+        <a href="#ordersSection">
+          <i class="fa-solid fa-box"></i>
+          Orders
+        </a>
+
+        <a href="../index.html">
+          <i class="fa-solid fa-store"></i>
+          Visit Store
+        </a>
+
+      </nav>
+
+      <!-- Sidebar Bottom -->
+
+      <div class="admin-sidebar-bottom">
+
+        <a href="../index.html">
+          <i class="fa-solid fa-arrow-left"></i>
+          Back To Website
+        </a>
+
+      </div>
+
+    </aside>
+
+
+    <!-- ===============================
+         Main Content
+    ================================ -->
+
+    <main class="admin-main" id="dashboard">
+
+      <!-- Topbar -->
+
+      <div class="admin-topbar">
+
+        <div>
+          <h1>Dashboard</h1>
+
+          <p>
+            Welcome back! Here's what's happening with your store.
+          </p>
+        </div>
+
+        <a href="../index.html" class="view-store-btn">
+          <i class="fa-solid fa-store"></i>
+          Visit Store
+        </a>
+
+      </div>
+
+
+      <!-- ===============================
+           Statistics
+      ================================ -->
+
+      <section class="admin-stats">
+
+        <!-- Total Orders -->
+
+        <div class="stat-card">
+
+          <div>
+
+            <p>Total Orders</p>
+
+            <div class="stat-icon purple">
+              <i class="fa-solid fa-box"></i>
+            </div>
+
+          </div>
+
+          <h2 id="totalOrders">0</h2>
+
+        </div>
+
+
+        <!-- Total Revenue -->
+
+        <div class="stat-card">
+
+          <div>
+
+            <p>Total Revenue</p>
+
+            <div class="stat-icon green">
+              <i class="fa-solid fa-dollar-sign"></i>
+            </div>
+
+          </div>
+
+          <h2 id="totalRevenue">$0.00</h2>
+
+        </div>
+
+
+        <!-- Pending Orders -->
+
+        <div class="stat-card">
+
+          <div>
+
+            <p>Pending Orders</p>
+
+            <div class="stat-icon orange">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+
+          </div>
+
+          <h2 id="pendingOrders">0</h2>
+
+        </div>
+
+
+        <!-- Delivered Orders -->
+
+        <div class="stat-card">
+
+          <div>
+
+            <p>Delivered Orders</p>
+
+            <div class="stat-icon blue">
+              <i class="fa-solid fa-check-circle"></i>
+            </div>
+
+          </div>
+
+          <h2 id="deliveredOrders">0</h2>
+
+        </div>
+
+      </section>
+
+
+      <!-- ===============================
+           Orders Section
+      ================================ -->
+
+      <section class="admin-orders-section" id="ordersSection">
+
+        <!-- Section Header -->
+
+        <div class="admin-section-header">
+
+          <h2>Recent Orders</h2>
+
+          <span id="adminOrdersCount">
+            0 Orders
+          </span>
+
+        </div>
+
+
+        <!-- Search and Filters -->
+
+        <div class="admin-filters">
+
+          <div class="admin-search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+              type="text"
+              id="adminSearch"
+              placeholder="Search by order ID or customer name..."
+              autocomplete="off"
+            >
+
+          </div>
+
+
+          <select
+            id="adminStatusFilter"
+            class="admin-filter-select"
+          >
+
+            <option value="all">All Orders</option>
+
+            <option value="pending">Pending</option>
+
+            <option value="processing">Processing</option>
+
+            <option value="delivered">Delivered</option>
+
+            <option value="cancelled">Cancelled</option>
+
+          </select>
+
+        </div>
+
+
+        <!-- Orders Table -->
+
+        <div class="admin-table-wrapper">
+
+          <table class="admin-table" id="adminOrdersTable">
+
+            <thead>
+
+              <tr>
+
+                <th>Order ID</th>
+
+                <th>Customer</th>
+
+                <th>Date</th>
+
+                <th>Payment</th>
+
+                <th>Total</th>
+
+                <th>Status</th>
+
+                <th>Actions</th>
+
+              </tr>
+
+            </thead>
+
+
+            <tbody>
+              <!-- Orders will be rendered using JavaScript -->
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+        <!-- Empty State -->
+
+        <div
+          class="admin-empty-state"
+          id="adminEmptyState"
+          style="display: none;"
+        >
+
+          <i class="fa-solid fa-box-open"></i>
+
+          <h3>No Orders Found</h3>
+
+          <p>
+            There are no orders matching your search.
+          </p>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+
+  <!-- ===============================
+       JavaScript Files
+  ================================ -->
+
+  <script src="../js/main.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin.js"></script>
+
+</body>
+
+</html>
